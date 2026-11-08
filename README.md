@@ -72,11 +72,16 @@ KiCad Command Line Interface (CLI) ⟶ project workflow :
 * https://docs.kicad.org/master/en/cli/cli.html
 
 KiCad useful plugins :
-* Interactive HTML BOM : https://github.com/openscopeproject/InteractiveHtmlBom
+* Interactive HTML BOM : https://github.com/openscopeproject/InteractiveHtmlBom :thumbsup:
 * Board2Pdf : https://gitlab.com/dennevi/Board2Pdf
 * KiKit PCB panelization : https://github.com/yaqwsx/KiKit :thumbsup:
 * PcbDraw convert PCB into 2D drawing : https://github.com/yaqwsx/PcbDraw :thumbsup:
 * Solarized Dark theme : https://github.com/pointhi/kicad-color-schemes
+
+KiCad external symbols, footprints, 3D libraries :
+* https://componentsearchengine.com
+* https://www.snapeda.com
+* https://www.ultralibrarian.com
 
 KiCad manufacturers support repositories :
 * https://github.com/AislerHQ/aisler-support
