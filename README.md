@@ -56,6 +56,12 @@ KiCad :
 * https://docs.kicad.org
 * Plugins repository : https://www.kicad.org/pcm/
 
+KiCad forum :
+* https://forum.kicad.info/ :wave:
+
+KiCad YouTube channel :
+* https://www.youtube.com/@kicadeda
+
 KiCad Electrical Rule Check (ERC) ⟶ schematic workflow :
 * https://docs.kicad.org/master/en/eeschema/eeschema.html#erc
 
@@ -91,7 +97,7 @@ Projects using KiCad :
 * https://www.elektormagazine.fr/labs?sort=relevancy&q=kicad from Elektor Labs and contributors
 
 KiCad books :
-* Elektor Ebooks bundle "KiCad Like a Pro" : https://www.elektor.fr/products/kicad-like-a-pro-e-book-bundle from [Peter Dalmaris](https://github.com/futureshocked) :ok_hand:
+* :new: Elektor Ebook "KiCad Like a Pro – Getting Started" 5th edition : https://www.elektor.fr/products/kicad-like-a-pro-getting-started from [Peter Dalmaris](https://github.com/futureshocked) :ok_hand:
 
 Bash script :
 * https://www.gnu.org/software/bash/manual/
