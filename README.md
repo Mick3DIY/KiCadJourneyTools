@@ -36,7 +36,7 @@ More informations : https://docs.kicad.org/master/en/eeschema/eeschema.html#vari
 
 ## Printed Circuit Board (PCB) :
 
-If you want a quick and affordable manufacturer for your next electronic project, get a unique 10€ coupon code in <ins>your first order</ins> in [AISLER](https://aisler.net) with my referral code : `MakeInEurope-ECYPW` :heart:
+If you want a quick and affordable manufacturer for your next electronic project, get a unique 10€ coupon code in <ins>your first order</ins> in AISLER with my referral code : `MakeInEurope-ECYPW` :heart:
 
 Big thanks to [AISLER](https://aisler.net) PCB manufacturer :eu:
 
@@ -46,7 +46,7 @@ Big thanks to [AISLER](https://aisler.net) PCB manufacturer :eu:
 - [x] [code] Add script for managing KiCad project with a normal workflow : schematic, PCB...
 - [ ] [code] Add script for creating custom design rules (.kicad_dru), step by step
 - [ ] [code] Add script for creating common jobsets file (all projects)
-- [ ] [code] Add a empty KiCad project files, version 9 or 10 ?
+- [ ] [code] Add a empty KiCad project files (template), version 9 or 10 ?
 - [ ] [code] Add more scripts and codes, any ideas ? :laughing:
 
 ## Documentation :
@@ -62,20 +62,24 @@ KiCad forum :
 KiCad YouTube channel :
 * https://www.youtube.com/@kicadeda
 
-KiCad Electrical Rule Check (ERC) ⟶ schematic workflow :
-* https://docs.kicad.org/master/en/eeschema/eeschema.html#erc
+KiCad workflows :
+* Electrical Rule Check (ERC) ⟶ schematic :
+    * https://docs.kicad.org/master/en/eeschema/eeschema.html#erc
 
-KiCad Custom Design Rules (DRC) ⟶ PCB workflow :
-* https://docs.kicad.org/master/en/pcbnew/pcbnew.html#custom-design-rules
+* Custom Design Rules (CDR) ⟶ PCB :
+    * https://docs.kicad.org/master/en/pcbnew/pcbnew.html#custom-design-rules
 
-KiCad Design Rule Check (DRC) ⟶ PCB workflow :
-* https://docs.kicad.org/master/en/pcbnew/pcbnew.html#design-rule-checking
+* Design Rule Check (DRC) ⟶ PCB :
+    * https://docs.kicad.org/master/en/pcbnew/pcbnew.html#design-rule-checking
 
-KiCad jobsets ⟶ project workflow :
-* https://docs.kicad.org/master/en/kicad/kicad.html#jobsets
+* Jobsets ⟶ project :
+    * https://docs.kicad.org/master/en/kicad/kicad.html#jobsets
 
-KiCad Command Line Interface (CLI) ⟶ project workflow :
-* https://docs.kicad.org/master/en/cli/cli.html
+* Command Line Interface (CLI) ⟶ project :
+    * https://docs.kicad.org/master/en/cli/cli.html
+
+KiCad Inter-Process Communication API (> KiCad v9.x) :
+* https://dev-docs.kicad.org/en/apis-and-binding/index.html
 
 KiCad useful plugins :
 * Interactive HTML BOM : https://github.com/openscopeproject/InteractiveHtmlBom :thumbsup:
@@ -94,10 +98,12 @@ KiCad manufacturers support repositories :
 
 Projects using KiCad :
 * https://passionelectronique.fr with many tutorials from Jérôme Tomski [FR] :ok_hand:
-* https://www.elektormagazine.fr/labs?sort=relevancy&q=kicad from Elektor Labs and contributors
+* https://www.elektormagazine.com/labs?sort=relevancy&q=kicad from Elektor Labs and contributors
+* https://www.hackster.io/kicad from Hackster.io and contributors
 
 KiCad books :
-* :new: Elektor Ebook "KiCad Like a Pro – Getting Started" 5th edition : https://www.elektor.fr/products/kicad-like-a-pro-getting-started from [Peter Dalmaris](https://github.com/futureshocked) :ok_hand:
+* **NEW** Elektor Ebook "KiCad Like a Pro – Getting Started" 5th edition :
+https://www.elektor.fr/products/kicad-like-a-pro-getting-started from [Peter Dalmaris](https://github.com/futureshocked) :ok_hand:
 
 Bash script :
 * https://www.gnu.org/software/bash/manual/
