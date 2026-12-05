@@ -60,7 +60,7 @@ KiCad forum :
 * https://forum.kicad.info/ :wave:
 
 KiCad YouTube channel :
-* https://www.youtube.com/@kicadeda
+* https://www.youtube.com/@kicadeda (with last KiCad KiCon Europe 2026)
 
 KiCad workflows :
 * Electrical Rule Check (ERC) ⟶ schematic :
@@ -102,8 +102,10 @@ Projects using KiCad :
 * https://www.hackster.io/kicad from Hackster.io and contributors
 
 KiCad books :
-* **NEW** Elektor Ebook "KiCad Like a Pro – Getting Started" 5th edition :
+* **NEW** Elektor Ebook "KiCad Like a Pro – Getting Started" 5th edition :\
 https://www.elektor.fr/products/kicad-like-a-pro-getting-started from [Peter Dalmaris](https://github.com/futureshocked) :ok_hand:
+* For the Raspberry Pi Pico board "Design an RP2040 board with KiCad" from the Raspberry Pi foundation :\
+https://magazine.raspberrypi.com/books/design-rp2040-pcb-board-kicad
 
 Bash script :
 * https://www.gnu.org/software/bash/manual/
