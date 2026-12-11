@@ -42,11 +42,11 @@ Big thanks to [AISLER](https://aisler.net) PCB manufacturer :eu:
 
 ## TODO :
 
-- [x] [code] Add script for creating new KiCad project folders, files
-- [x] [code] Add script for managing KiCad project with a normal workflow : schematic, PCB...
-- [ ] [code] Add script for creating custom design rules (.kicad_dru), step by step
-- [ ] [code] Add script for creating common jobsets file (all projects)
-- [ ] [code] Add a empty KiCad project files (template), version 9 or 10 ?
+- [x] [code][new] Add script for creating new KiCad project folders, files
+- [x] [code][manage] Add script for managing KiCad project with a normal workflow : schematic, PCB...
+- [ ] [code][new] Add script for creating custom design rules (.kicad_dru), step by step **WIP**
+- [ ] [code][new] Add script for creating common jobsets file (template)
+- [ ] [code][new] Add an empty KiCad project files (template), version 9 or 10 ?
 - [ ] [code] Add more scripts and codes, any ideas ? :laughing:
 
 ## Documentation :
@@ -60,7 +60,7 @@ KiCad forum :
 * https://forum.kicad.info/ :wave:
 
 KiCad YouTube channel :
-* https://www.youtube.com/@kicadeda (with last KiCad KiCon Europe 2026)
+* https://www.youtube.com/@kicadeda (with last KiCad KiCon Europe 2026) :clap:
 
 KiCad workflows :
 * Electrical Rule Check (ERC) ⟶ schematic :
@@ -110,7 +110,7 @@ https://magazine.raspberrypi.com/books/design-rp2040-pcb-board-kicad
 Bash script :
 * https://www.gnu.org/software/bash/manual/
 * https://linuxcommand.org from William Shotts :penguin: :pray:
-* https://github.com/bobbyiliev/introduction-to-bash-scripting :ok_hand:
+* https://github.com/bobbyiliev/introduction-to-bash-scripting from Bobby Iliev :ok_hand:
 * https://itsfoss.com/bash-scripting-tutorial/ [beginners]
 
 
