@@ -4,8 +4,8 @@
 # GitHub project : https://github.com/Mick3DIY/KiCadJourneyTools
 # ---------------------------------------------------------------------------------------
 # Usage :
-# - with your default language : ./add_CDR_project.sh <project_name>
-# - with a particular language : LANG=en ./add_CDR_project.sh <project_name>
+# - with your default language : ./add_CDR_file.sh <project_name>
+# - with a particular language : LANG=en ./add_CDR_file.sh <project_name>
 # ---------------------------------------------------------
 # Check Bash script (strict mode)
 set -euo pipefail
@@ -64,7 +64,7 @@ MIN_TEXT_THICKNESS="0.15"
 create_rules() {
     local file="$1"
     cat > "$file" <<EOF
-(version 1)
+(version 1.1)
 # Minimal rules, feel free to customize !
 # From AISLER HASL surface finish : https://community.aisler.net/t/pcb-design-rules/41
 # 2 Layer 1.6 mm 35 µm HASL : https://community.aisler.net/t/2-layer-1-6-mm-35-m-hasl-design-rules/3735
@@ -108,6 +108,21 @@ create_rules() {
   (layer "?.SilkS")
   (constraint text_height (min ${MIN_TEXT_HEIGHT}mm))
   (constraint text_thickness (min ${MIN_TEXT_THICKNESS}mm)))
+
+# From AISLER custom DRC rules
+(rule "AISLER-Max Drill Hole Size PTH"
+    (constraint hole_size (max ${MAX_HOLE_SIZE}mm))
+    (condition "A.Pad_Type == 'Through-hole'"))
+
+(rule "AISLER-Disallow buried via"
+   (constraint disallow buried_via))
+
+(rule "AISLER-Disallow micro via"
+   (constraint disallow micro_via))
+
+(rule "AISLER-Disallow solder mask margin overrides"
+    (constraint assertion "A.Soldermask_Margin_Override == 0mm || A.Soldermask_Margin_Override == null")
+    (condition "A.Type == 'Pad'"))
 EOF
 }
 # ---------------------------------------------------------

@@ -44,8 +44,8 @@ Big thanks to [AISLER](https://aisler.net) PCB manufacturer :eu:
 
 - [x] [code][new] Add script for creating new KiCad project folders, files
 - [x] [code][manage] Add script for managing KiCad project with a normal workflow : schematic, PCB...
-- [ ] [code][new] Add script for creating custom design rules (.kicad_dru), step by step **WIP**
-- [ ] [code][new] Add script for creating common jobsets file (template)
+- [x] [code][new] Add script for creating custom design rules (.kicad_dru), step by step
+- [ ] [code][new] Add script for creating common jobsets file (template) **WIP**
 - [ ] [code][new] Add an empty KiCad project files (template), version 9 or 10 ?
 - [ ] [code] Add more scripts and codes, any ideas ? :laughing:
 
