@@ -47,15 +47,16 @@ GREEN="\e[32m"
 RED="\e[0;31m"
 RESET="\e[0m"
 # All design rule values (mm), customize as needed
-MIN_TRACK_WIDTH="0.125"
-MIN_CLEARANCE="0.125"
-MIN_VIA_DIAMETER="0.45"
+RULES_PREFIX="MyCDR-"
+MIN_TRACK_WIDTH="0.2"
+MIN_CLEARANCE="0.15"
+MIN_VIA_DIAMETER="0.3"
 MIN_VIA_HOLE="0.25"
-MIN_ANNULAR_RING="0.15"
+MIN_ANNULAR_RING="0.2"
 MIN_EDGE_CLEARANCE="0.3"
 MAX_HOLE_SIZE="5.6"
-MIN_SILK_CLEARANCE="0.15"
-MIN_TEXT_HEIGHT="1.0"
+MIN_SILK_CLEARANCE="0.125"
+MIN_TEXT_HEIGHT="0.8"
 MIN_TEXT_THICKNESS="0.15"
 # ---------------------------------------------------------
 # Global functions
@@ -64,12 +65,49 @@ create_rules() {
     local file="$1"
     cat > "$file" <<EOF
 (version 1)
-# Minimal rules, feel free to add yours !
+# Minimal rules, feel free to customize !
+# From AISLER HASL surface finish : https://community.aisler.net/t/pcb-design-rules/41
+# 2 Layer 1.6 mm 35 µm HASL : https://community.aisler.net/t/2-layer-1-6-mm-35-m-hasl-design-rules/3735
 
-(rule "min-track-width"
+(rule "${RULES_PREFIX}min-track-width"
     (layer outer)
     (condition "A.Type == 'track'")
     (constraint track_width (min ${MIN_TRACK_WIDTH}mm)))
+
+(rule "${RULES_PREFIX}min-clearance"
+  (layer outer)
+  (condition "A.Type == 'track' && B.Type == 'track'")
+  (constraint clearance (min ${MIN_CLEARANCE}mm)))
+
+(rule "${RULES_PREFIX}min-via-diameter"
+  (condition "A.Type == 'via'")
+  (constraint via_diameter (min ${MIN_VIA_DIAMETER}mm)))
+
+(rule "${RULES_PREFIX}min-via-hole"
+  (condition "A.Type == 'via'")
+  (constraint hole_size (min ${MIN_VIA_HOLE}mm)))
+
+(rule "${RULES_PREFIX}min-annular-ring"
+  (condition "A.Type == 'via'")
+  (constraint annular_width (min ${MIN_ANNULAR_RING}mm)))
+
+(rule "${RULES_PREFIX}edge-clearance"
+  (condition "A.Type == 'track' || A.Type == 'pad' || A.Type == 'zone'")
+  (constraint edge_clearance (min ${MIN_EDGE_CLEARANCE}mm)))
+
+(rule "${RULES_PREFIX}max-hole-size"
+  (condition "A.Type == 'via' || A.Type == 'pad'")
+  (constraint hole_size (max ${MAX_HOLE_SIZE}mm)))
+
+(rule "${RULES_PREFIX}silk-clearance"
+  (layer outer)
+  (condition "A.Type == 'pad' && (B.Type == 'text' || B.Type == 'graphic')")
+  (constraint silk_clearance (min ${MIN_SILK_CLEARANCE}mm)))
+
+(rule "${RULES_PREFIX}min-text"
+  (layer "?.SilkS")
+  (constraint text_height (min ${MIN_TEXT_HEIGHT}mm))
+  (constraint text_thickness (min ${MIN_TEXT_THICKNESS}mm)))
 EOF
 }
 # ---------------------------------------------------------
@@ -83,9 +121,9 @@ if [[ -z "$project_name" ]]; then
         echo -e "${RED}$(trans err_no_name)${RESET}" >&2; exit 1;
     fi
 fi
-#
+# CDR file name
 rules_file="${project_name}.kicad_dru"
-#
+# Add rules to the CDR file
 create_rules "${rules_file}"
 # Success ! ^^
 echo -e "${GREEN}$(trans create_success "$rules_file")${RESET}"
