@@ -8,7 +8,9 @@ A simple repository with scripts, codes and tips that I'm using every day, to wi
 
 ## Codes :
 
-* For new project, Bash script : [new_project](new_project/) folder
+* For new project, Bash scripts : [new_project](new_project/) folder
+    * `new_PCB_project.sh` : when you start a new KiCad project with folders...
+    * `add_CDR_file.sh` : when you want to add a custom design rules (CDR) file to a KiCad project
 * To manage project, Bash script : [manage_project](manage_project/) folder
 
 ## Text variables :
